@@ -1,4 +1,4 @@
-"""
+   """
 Importação BotConversa — Stilo Odonto
 Pacientes excluídos: Dentista Responsável = Robson
 
@@ -176,6 +176,11 @@ if __name__ == "__main__":
 
         # Atualiza campos personalizados
         campos_atualizados = []
+
+        campo_perfil = campos.get("perfil_paciente")
+        if campo_perfil:
+            atualizar_campo(sub_id, campo_perfil, "tratamento em andamento")
+            campos_atualizados.append("perfil_paciente")
 
         if campo_dentista and p.get("dentista"):
             atualizar_campo(sub_id, campo_dentista, p["dentista"])
