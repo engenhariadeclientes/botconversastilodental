@@ -96,7 +96,7 @@ PACIENTES = [
     {"nome": "Benicio Soares da Silva", "telefone": "5521997052733", "email": "", "dentista": "Dra. Indianara", "data_nascimento": "28/10/2013"},
     {"nome": "Gabriel Rossi", "telefone": "5547992686108", "email": "rossi.gabb@gmail.com", "dentista": "Dra. Indianara", "data_nascimento": "13/04/2010"},
     {"nome": "Gabriel Ramon da Silva Melo", "telefone": "5547996795699", "email": "", "dentista": "Dra. Indianara", "data_nascimento": "03/04/2014"},
-    {"nome": "Carlos Eduardo Fernando Brtito", "telefone": "", "email": "carloseduardo20033105@gmail.com", "dentista": "Dra. Indianara", "data_nascimento": "31/05/2003"},
+    {"nome": "Carlos Eduardo Fernando Brtito", "telefone": "5591985363607", "email": "carloseduardo20033105@gmail.com", "dentista": "Dra. Indianara", "data_nascimento": "31/05/2003"},
 ]
 
 # ─── FUNÇÕES ──────────────────────────────────────────────────────────────────
