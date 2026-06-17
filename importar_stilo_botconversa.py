@@ -147,8 +147,8 @@ if __name__ == "__main__":
     campos = buscar_campos()
 
     # Mapeia os campos que existem na conta
-    campo_dentista  = campos.get("dentista") or campos.get("DENTISTA") or campos.get("Dentista Responsável") or campos.get("dentista_responsavel")
-    campo_nasc      = campos.get("data_nascimento") or campos.get("DATA_NASCIMENTO") or campos.get("Data Nascimento") or campos.get("nascimento")
+    campo_dentista  = campos.get("Dentista responsável")
+    campo_nasc      = None  # campo nao existe nesta conta
 
     if not campo_dentista:
         print("  ⚠️  Campo 'dentista' não encontrado. Campos disponíveis:", list(campos.keys()))
